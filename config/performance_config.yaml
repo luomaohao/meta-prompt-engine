@@ -1,0 +1,31 @@
+# Performance-optimized configuration for Meta Prompt Engine
+# Use this for high-throughput applications
+
+# Target settings
+target: "openai"  # Fixed target for consistency
+
+# Optimization settings
+enable_optimization: true
+enable_llm_optimization: false  # Disabled for performance
+max_optimization_passes: 2  # Reduced passes
+
+# Relaxed security for performance
+enable_security_filtering: true
+security_level: "low"
+block_harmful_content: true
+block_prompt_injection: false  # Disabled for performance
+block_pii_leakage: false  # Disabled for performance
+
+# Language settings
+language: "auto"
+
+# Performance settings
+enable_caching: true  # Essential for performance
+timeout_seconds: 60.0
+
+# Debug settings
+debug_mode: false
+
+# Logging settings
+log_level: "ERROR"  # Minimal logging
+log_file: null

@@ -1,0 +1,25 @@
+# Core dependencies
+pydantic>=2.0.0
+click>=8.0.0
+pyyaml>=6.0
+jsonschema>=4.0.0
+
+# NLP dependencies
+spacy>=3.6.0
+nltk>=3.8.0
+
+# Parser dependencies
+lark>=1.1.0
+
+# LLM integration
+openai>=1.0.0
+anthropic>=0.20.0
+
+# Development dependencies
+pytest>=7.0.0
+black>=23.0.0
+isort>=5.12.0
+mypy>=1.0.0
+
+# Optional: for advanced parsing
+# antlr4-python3-runtime>=4.13.0

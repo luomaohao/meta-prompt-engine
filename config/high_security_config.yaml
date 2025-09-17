@@ -1,0 +1,31 @@
+# High security configuration for Meta Prompt Engine
+# Use this for production environments or when handling sensitive data
+
+# Target settings
+target: null
+
+# Optimization settings (disabled for security)
+enable_optimization: false
+enable_llm_optimization: false
+max_optimization_passes: 1
+
+# Strict security settings
+enable_security_filtering: true
+security_level: "strict"
+block_harmful_content: true
+block_prompt_injection: true
+block_pii_leakage: true
+
+# Language settings
+language: "auto"
+
+# Performance settings (caching disabled for security)
+enable_caching: false
+timeout_seconds: 15.0
+
+# Debug settings (disabled for security)
+debug_mode: false
+
+# Logging settings
+log_level: "WARNING"
+log_file: "/var/log/prompt_compiler_security.log"

@@ -1,0 +1,30 @@
+# Default configuration for Meta Prompt Engine
+
+# Target settings
+target: null  # Will auto-select based on task (openai, anthropic, local_llm, generic)
+
+# Optimization settings
+enable_optimization: true
+enable_llm_optimization: false  # Set to true to use LLM for optimization (requires API keys)
+max_optimization_passes: 3
+
+# Security settings
+enable_security_filtering: true
+security_level: "medium"  # low, medium, high, strict
+block_harmful_content: true
+block_prompt_injection: true
+block_pii_leakage: true
+
+# Language settings
+language: "auto"  # auto, zh, en, ja
+
+# Performance settings
+enable_caching: false  # Enable for better performance in repeated usage
+timeout_seconds: 30.0
+
+# Debug settings
+debug_mode: false
+
+# Logging settings
+log_level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+log_file: null  # Set to file path to enable file logging
